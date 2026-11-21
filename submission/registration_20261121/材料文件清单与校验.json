@@ -1,0 +1,56 @@
+{
+  "software_name": "多模态肿瘤生存风险预测与分析软件",
+  "version": "V1.0",
+  "source_commit": "2287b880d3a05ac75e5d1404a5cb6a8c97f46fd9",
+  "materials_date": "2026-11-21",
+  "source_modified": false,
+  "source_pages": 8,
+  "manual_pages": 8,
+  "files": [
+    {
+      "name": "01_用户使用说明书_V1.0.pdf",
+      "size": 416699,
+      "sha256": "f1b31f82360364abb40c1b26f1a3ad43be71ece4da8191d421613388f7916a5f"
+    },
+    {
+      "name": "02_源程序鉴别材料_V1.0.pdf",
+      "size": 231205,
+      "sha256": "98f5203965eee32ca362285e407cc45a453ab956cefcad9451ad6948c3ca008f"
+    },
+    {
+      "name": "01_用户使用说明书_V1.0.docx",
+      "size": 48851,
+      "sha256": "467ca725e01d4f0329e7ce276f1838630c83e7c009cefabd21cf60dd9362e4a4"
+    },
+    {
+      "name": "02_源程序鉴别材料_V1.0.docx",
+      "size": 51998,
+      "sha256": "e2c67d56320b2d5508e257e92a58fc187fc45729df9da89e75b1852b97d9181c"
+    },
+    {
+      "name": "03_本页填写与上传指南.docx",
+      "size": 42794,
+      "sha256": "6523f20cf53baf54e9750b897dc710471b6b7f29ddec9624b3b1dd02698188ae"
+    },
+    {
+      "name": "03_本页填写文本.txt",
+      "size": 4503,
+      "sha256": "c02cf11cbf632549600350b65e817d22327273056fa0b636fd2b19e21ecba08c"
+    },
+    {
+      "name": "04_材料修订与运行复核记录.txt",
+      "size": 4118,
+      "sha256": "26cc4124e59a679825e6582a5a9386f8528bdfcf38cb4718c33c099f9eb50ec8"
+    },
+    {
+      "name": "本页字段与字符统计.json",
+      "size": 5317,
+      "sha256": "a8e6707c3cf8f08a065ff82e9059540fb9d5b0b68ca4f771044a0a8df6a97db9"
+    },
+    {
+      "name": "源码统计与交存范围.json",
+      "size": 6518,
+      "sha256": "b2111dcba7de757ef59d366630a4195f0068a26f59cab93722de10c9a80e0089"
+    }
+  ]
+}

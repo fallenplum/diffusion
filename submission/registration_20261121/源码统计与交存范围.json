@@ -1,0 +1,231 @@
+{
+  "software_name": "多模态肿瘤生存风险预测与分析软件",
+  "version": "V1.0",
+  "repository": "https://github.com/fallenplum/diffusion",
+  "branch": "release/r4-multimodal-survival-v1.0",
+  "commit": "2287b880d3a05ac75e5d1404a5cb6a8c97f46fd9",
+  "program_scope": "r4surv目录全部9个Python运行模块，不含测试、依赖安装包、研究分支及材料生成脚本。",
+  "original_source_files_modified": false,
+  "statistics": {
+    "python_runtime_files": 9,
+    "physical_lines_including_blank_lines_and_comments": 438,
+    "nonblank_lines_including_comments_and_docstrings": 390,
+    "test_file_excluded": {
+      "path": "tests/test_release.py",
+      "physical_lines": 39,
+      "nonblank_lines": 33
+    }
+  },
+  "files": [
+    {
+      "path": "r4surv/__init__.py",
+      "sha256": "4d7dfb77d72c6c9838714d76e9821463226ae1675a22c2883a1f171ba0963f50",
+      "physical_lines": 2,
+      "nonblank_lines": 2,
+      "bytes": 83
+    },
+    {
+      "path": "r4surv/reference.py",
+      "sha256": "f462195ddb4929fec6f7847038d0df3d98e0defa881cc2905e34ac9881a28007",
+      "physical_lines": 63,
+      "nonblank_lines": 55,
+      "bytes": 2585
+    },
+    {
+      "path": "r4surv/preprocess.py",
+      "sha256": "8115be5cda1ef0500f17d4deb0f66d280afe0094e89d675bc1936d05dc8db49d",
+      "physical_lines": 111,
+      "nonblank_lines": 93,
+      "bytes": 5266
+    },
+    {
+      "path": "r4surv/io.py",
+      "sha256": "1c098a3f91f47bfb1aefd5b14a7ef052cac59f8d8931618f6644335cc5ed17f6",
+      "physical_lines": 27,
+      "nonblank_lines": 26,
+      "bytes": 1543
+    },
+    {
+      "path": "r4surv/cox.py",
+      "sha256": "f277b6e3eba2ce1df67349575a33c42a473003fe4f3f9a94a53ff76a644dff1c",
+      "physical_lines": 48,
+      "nonblank_lines": 42,
+      "bytes": 2424
+    },
+    {
+      "path": "r4surv/model.py",
+      "sha256": "eea2ecf3eed60c1aeb0172f621f971e56f9b011bd861482e2f821825ae348bc6",
+      "physical_lines": 92,
+      "nonblank_lines": 82,
+      "bytes": 4567
+    },
+    {
+      "path": "r4surv/demo.py",
+      "sha256": "69120ca71313664c077d790e671b247b87173a86d19fd65f85aeb2727ea4d16c",
+      "physical_lines": 33,
+      "nonblank_lines": 32,
+      "bytes": 1949
+    },
+    {
+      "path": "r4surv/cli.py",
+      "sha256": "019b7cdf724db74af1ef56fe398a7534fbdeeb69c0a792b372ecfd2f1b48693d",
+      "physical_lines": 60,
+      "nonblank_lines": 56,
+      "bytes": 4137
+    },
+    {
+      "path": "r4surv/__main__.py",
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+      "physical_lines": 2,
+      "nonblank_lines": 2,
+      "bytes": 29
+    }
+  ],
+  "layout": {
+    "paper": "A4 portrait",
+    "header": "多模态肿瘤生存风险预测与分析软件 V1.0",
+    "page_number_position": "upper right",
+    "source_font_size_pt": 9,
+    "line_spacing_pt": 10.8,
+    "code_appearance": "monochrome",
+    "formatting": "各模块保持原始行序与非空行原文，仅省略排版空行；显示原文件行号。超长源码行由Word视觉折行，未删除字符或改写源码。路径标题及原行号为排版标识，不计入源码量。",
+    "original_files_preserved": "原始.py文件未改动，完整空行、缩进、注释及文本可按逐文件SHA256核对。",
+    "ordering": [
+      "__init__.py",
+      "reference.py",
+      "preprocess.py",
+      "io.py",
+      "cox.py",
+      "model.py",
+      "demo.py",
+      "cli.py",
+      "__main__.py"
+    ],
+    "planned_page_count": 8,
+    "pages": [
+      {
+        "page": 1,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/__init__.py",
+          "line": 1
+        },
+        "last": {
+          "path": "r4surv/reference.py",
+          "line": 56
+        }
+      },
+      {
+        "page": 2,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/reference.py",
+          "line": 57
+        },
+        "last": {
+          "path": "r4surv/preprocess.py",
+          "line": 55
+        }
+      },
+      {
+        "page": 3,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/preprocess.py",
+          "line": 56
+        },
+        "last": {
+          "path": "r4surv/preprocess.py",
+          "line": 111
+        }
+      },
+      {
+        "page": 4,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/io.py",
+          "line": 1
+        },
+        "last": {
+          "path": "r4surv/cox.py",
+          "line": 28
+        }
+      },
+      {
+        "page": 5,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/cox.py",
+          "line": 29
+        },
+        "last": {
+          "path": "r4surv/model.py",
+          "line": 34
+        }
+      },
+      {
+        "page": 6,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/model.py",
+          "line": 35
+        },
+        "last": {
+          "path": "r4surv/model.py",
+          "line": 92
+        }
+      },
+      {
+        "page": 7,
+        "original_nonblank_source_lines": 50,
+        "first": {
+          "path": "r4surv/demo.py",
+          "line": 1
+        },
+        "last": {
+          "path": "r4surv/cli.py",
+          "line": 20
+        }
+      },
+      {
+        "page": 8,
+        "original_nonblank_source_lines": 40,
+        "first": {
+          "path": "r4surv/cli.py",
+          "line": 21
+        },
+        "last": {
+          "path": "r4surv/__main__.py",
+          "line": 2
+        }
+      }
+    ]
+  },
+  "deliverables": {
+    "docx": "02_源程序鉴别材料_V1.0.docx",
+    "pdf": "02_源程序鉴别材料_V1.0.pdf"
+  },
+  "checks": {
+    "all_runtime_modules_included": true,
+    "each_nonfinal_page_at_least_50_original_nonblank_lines": true,
+    "pdf_actual_page_count": 8,
+    "visual_review": "已使用render_docx渲染并逐页检查8页PNG，页眉、右上页码、源码行号与长行换行正常，无截断或重叠。",
+    "pdf_source_line_counts": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      40
+    ],
+    "all_nonblank_source_text_and_indentation_matches_original": true,
+    "all_source_sha256_unchanged": true,
+    "no_code_or_document_padding": true
+  },
+  "deliverable_sha256": {
+    "02_源程序鉴别材料_V1.0.docx": "e2c67d56320b2d5508e257e92a58fc187fc45729df9da89e75b1852b97d9181c",
+    "02_源程序鉴别材料_V1.0.pdf": "98f5203965eee32ca362285e407cc45a453ab956cefcad9451ad6948c3ca008f"
+  }
+}

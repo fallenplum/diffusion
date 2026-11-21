@@ -7,6 +7,7 @@
 ```bash
 python -m pip install -r requirements.txt
 python -m r4surv demo --out demo_output
+python -m pip install pytest
 python -m pytest -q tests
 ```
 
@@ -33,3 +34,7 @@ python -m pytest -q tests
 此软件代码并不包含第三方CONCH/TITAN参数或第三方代码。`patient_id`仅用于结果对齐，不收集真实患者个人信息；演示文件全部使用`SYNTH`前缀合成编号。模型文件JSON是机器可读的固定推理状态，拒绝任意Pickle对象。软件对未见类别使用训练集词表，未见类别按全零one-hot处理。不得从本演示指标推断医学有效性。签署或提交软著前必须核对申请主体、合作开发及原学校大创任务书中的成果权属。
 
 见 `docs/使用说明书.md`、`docs/技术设计说明.md`、`submission/登记材料准备清单.md`。
+
+## 2026年11月21日登记材料整理
+
+本次整理沿用已发布V1.0运行源码，源码快照为 `2287b880d3a05ac75e5d1404a5cb6a8c97f46fd9`。更新说明文档与填报口径，补齐可上传的源程序及用户使用说明书PDF，文件位于 `submission/registration_20261121/`。源程序量为9个运行Python模块、438个物理行（390个非空行）；测试、第三方依赖和其他研究分支不计入本次交存范围。程序功能与原发布版本一致。

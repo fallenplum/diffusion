@@ -1,0 +1,35 @@
+{
+  "max_MAE_range_k50": 0.0,
+  "max_abs_global_swap": 1.8503717077085938e-17,
+  "max_oracle_excess": 0.0,
+  "metadata_fields": {
+    "data_clinical_patient.txt": [
+      "PATIENT_ID",
+      "CANCER_TYPE_ACRONYM"
+    ],
+    "data_clinical_sample.txt": [
+      "SAMPLE_ID",
+      "SAMPLE_TYPE",
+      "TISSUE_SOURCE_SITE_CODE",
+      "TUMOR_TISSUE_SITE"
+    ]
+  },
+  "metadata_projection_sha256": {
+    "data_clinical_patient.txt": "6c0040d09852fdddb0d3a6766ba8419e1c572b72767cd9027bca4f52e763826c",
+    "data_clinical_sample.txt": "bf5f0219395fc693a0cd917238609575035b8f3bb5335aeadd468bb6c5a5afd7"
+  },
+  "paired_sha256": "71b3ff39742a971f739ae0a7a356a025d68266f9160e428900198fc1c7a0e667",
+  "max_abs_es_by_fold": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_abs_replay_risk": 2.220446049250313e-16,
+  "max_abs_replay_R2": 1.5681900222830336e-15,
+  "TSS_sites": 36,
+  "TSS_n10": 16,
+  "TSS_covered_n": 459,
+  "all_checks_passed": true
+}

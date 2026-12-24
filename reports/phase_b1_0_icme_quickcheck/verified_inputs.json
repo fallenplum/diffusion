@@ -1,0 +1,109 @@
+{
+  "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "gseapy": "1.3.2",
+    "scikit-learn": "1.7.2",
+    "threadpoolctl": "3.6.0",
+    "scipy": "1.11.4"
+  },
+  "sha256": {
+    "patient_representations.npz": "3d27ebbdc65c6e76c7af183729875be2e732675cf117ccd97a22f2a6d0c6f259",
+    "fixed_patient_folds.csv": "7b7c6066c9d1164a43820f244593dce2e39139730d58a0077f7596c32c35a5d4",
+    "data_mrna_seq_v2_rsem.txt": "5887b1cb84d5df0faaf5e484fdcbf91d3836c12d4a7be4e81c2ba7e799ba8c90",
+    "mmp_hallmarks_signatures.csv": "d12450d83aea1d7a62d33782e4a46d19a2cc40d3db9cc39e54f6f8784fa284dd",
+    "B1_ICME_QuickCheck.zip": "de0f5f6e95a9674ad9a29a39ab2cddf4debc6e7b4ccc575b71b63913c95cb5ab",
+    "check.py": "838de06d821e2cd00c6f6015080f3fd2bf008b22db86e442dc2ed7241278c8f5",
+    "test_check.py": "c7646149774d04e3b83e13be032e688420051d5efa76e000828d1027848a4c9a",
+    "meta_mrna_seq_v2_rsem.txt": "4aab4da5122594d79647054d1df746b0ec1340d32ee702e0e06738054568dcf5"
+  },
+  "phase7_match": {
+    "patient_representations.npz": true,
+    "fixed_patient_folds.csv": false,
+    "data_mrna_seq_v2_rsem.txt": true,
+    "mmp_hallmarks_signatures.csv": true
+  },
+  "native_shape": [
+    512,
+    768
+  ],
+  "fold_n": {
+    "2": 103,
+    "1": 103,
+    "4": 102,
+    "3": 102,
+    "5": 102
+  },
+  "cache_same_order": true,
+  "native_finite": true,
+  "norm_range": [
+    0.9999999403953552,
+    1.0000001192092896
+  ],
+  "patient_order_sha256": "76a144d544b7461d669487625855dc7de65f115a6a2f65d7a20002b2a8e5008f",
+  "rna_first_cols": [
+    "Hugo_Symbol",
+    "Entrez_Gene_Id"
+  ],
+  "rna_samples": 592,
+  "sample_codes": {
+    "-01": 592
+  },
+  "duplicate_headers": 0,
+  "duplicate_patients": 0,
+  "matched_primary": 512,
+  "outside": 80,
+  "gene_rows": 20531,
+  "missing_symbols": 13,
+  "duplicate_excess": 7,
+  "duplicate_symbols": 7,
+  "unique_symbols": 20511,
+  "question_mark": 0,
+  "all": {
+    "negative": 184442,
+    "le_minus_one": 0,
+    "min": -0.96417865,
+    "max": 894409.0,
+    "nonfinite": 686448,
+    "nonfinite_valid_symbols": 684859,
+    "negative_distinct": 10049
+  },
+  "paired": {
+    "negative": 167186,
+    "le_minus_one": 0,
+    "min": -0.96417865,
+    "max": 894409.0,
+    "nonfinite": 613872,
+    "nonfinite_valid_symbols": 612451,
+    "negative_distinct": 9306
+  },
+  "pathways": 50,
+  "same_as_m3r": true,
+  "overlapping_symbols": 1666,
+  "min_matched": 31,
+  "max_matched": 197,
+  "fold_lf_sha256": "273ec884ea2bc7afbe817305c5c423e56c012790e610965e12f01ea1052e5f24",
+  "panel": {
+    "sha256": "e48fe3a1d39673bc39ec1b0976cf689c1915d5647a04cea98ed1e7b902df409d",
+    "rows": 17507,
+    "symbols": 17496,
+    "removed_rows": 3024,
+    "blank": 6,
+    "duplicate_excess": 5,
+    "outside_pattern_n": 24,
+    "negative_retained": 167186,
+    "mask_counts": {
+      "0": 309,
+      "3024": 203
+    },
+    "lost_hallmark_symbols": 155,
+    "matched_unique": 4013,
+    "matched_overlapping": 1624,
+    "min_matched": 29,
+    "max_matched": 196,
+    "min_coverage": 0.7435897435897436,
+    "max_coverage": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+  fold  k            method   n     MAE  gain_vs_global  gain_vs_mean  gain_vs_profile  gain_vs_swap  gain_vs_median_same_mask  list_overlap
+pooled 25            Global 512 0.70027         0.00000       0.00178         -0.00383      -0.00000                   0.08235       1.00000
+pooled 25        NeighborSD 512 0.68862         0.01165       0.01343          0.00782       0.03125                   0.06201       0.52385
+pooled 25              Mean 512 0.70206        -0.00178       0.00000         -0.00562       0.00826                   0.07603       0.64683
+pooled 25           Profile 512 0.69644         0.00383       0.00562          0.00000       0.01448                   0.07187       0.60575
+pooled 25 Profile+Neighbors 512 0.68726         0.01301       0.01479          0.00918       0.02628                   0.06607       0.56949
+pooled 25            Oracle 512 0.32566         0.37462       0.37640          0.37078       0.39399                   0.11244       0.50574

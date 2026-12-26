@@ -1,0 +1,513 @@
+encoder,split,fold,n,method,tuning_options,chosen,mse,gain_of_fixed_ranks
+uni,patient,1,103,AxisRank,1,per-axis-LOO,0.8102760817,0.005672898439
+uni,patient,1,103,AxisScore,1,per-axis-LOO,0.8169589309,0.01235574763
+uni,patient,1,103,Direct,1,raw,0.8157861649,0.01118298163
+uni,patient,1,103,Distill,15,"(0.1, 1.0)",0.8123314913,0.007728308058
+uni,patient,1,103,Identity,9,"('Identity', 0.004)",0.8177099845,0.01310680122
+uni,patient,1,103,IdentityFixed,1,raw,0.8216613036,0.01705812029
+uni,patient,1,103,ImagePrior,9,"('ImagePrior', 0.064)",0.8155342465,0.01093106317
+uni,patient,1,103,ImagePriorFixed,1,raw,0.8274667366,0.02286355335
+uni,patient,1,103,Matched50,9,"('Matched50', 0.016)",0.806067204,0.001464020767
+uni,patient,1,103,Matched50Fixed,1,raw,0.8047506811,0.0001474978597
+uni,patient,1,103,MatchedOutside1,1,raw,0.8041291063,-0.0004740769448
+uni,patient,1,103,MatchedOutside2,1,raw,0.805393191,0.0007900077409
+uni,patient,1,103,MatchedOutside3,1,raw,0.804027049,-0.0005761343094
+uni,patient,1,103,MatchedOutside4,1,raw,0.8047155946,0.0001124113442
+uni,patient,1,103,MatchedOutside5,1,raw,0.8030520114,-0.001551171849
+uni,patient,1,103,Members,1,raw,0.8049931984,0.0003900151119
+uni,patient,1,103,Nonlinear50,36,"('RBF50_1', 0.008)",0.8085693918,0.003966208475
+uni,patient,1,103,Outside,1,raw,0.804555294,-4.788925329e-05
+uni,patient,1,103,Ranks,9,"('Ranks', 0.008)",0.8040461628,-0.0005570204964
+uni,patient,1,103,RanksFixed,1,raw,0.8046031833,0
+uni,patient,1,103,ReScorePathRaw,1,0.4,0.9453486184,0.1407454351
+uni,patient,1,103,ReScorePathRefit,1,0.4,0.806090685,0.001487501695
+uni,patient,1,103,ReScorePathResidual,1,0.4,0.8057808394,0.001177656122
+uni,patient,1,103,ReScoreRankRaw,1,1.5,0.968650665,0.1640474817
+uni,patient,1,103,ReScoreRankRefit,1,1.5,0.8071487811,0.002545597852
+uni,patient,1,103,ReScoreRankResidual,1,1.5,0.8068639056,0.002260722294
+uni,patient,1,103,RerankOutside,1,raw,0.8049356889,0.0003325055881
+uni,patient,1,103,Residual50,36,"(0.1, 0.064)",0.8008394219,-0.003763761425
+uni,patient,1,103,StackRanks,9,0.016,0.8026734877,-0.001929695559
+uni,patient,1,103,StackRanksFixed,1,raw,0.8012249309,-0.003378252415
+uni,patient,1,103,TaskRank,65,"(0.5, 1.0)",0.8254741705,0.0208709872
+uni,patient,1,103,TaskScore,65,"(0.5, 1.0)",0.8193751568,0.01477197348
+uni,patient,2,103,AxisRank,1,per-axis-LOO,0.7598614373,0.02139394498
+uni,patient,2,103,AxisScore,1,per-axis-LOO,0.7622392421,0.02377174984
+uni,patient,2,103,Direct,1,raw,0.762387369,0.02391987669
+uni,patient,2,103,Distill,15,"(1.0, 0.5)",0.7579886332,0.01952114092
+uni,patient,2,103,Identity,9,"('Identity', 0.064)",0.7622420471,0.02377455484
+uni,patient,2,103,IdentityFixed,1,raw,0.7672125755,0.02874508324
+uni,patient,2,103,ImagePrior,9,"('ImagePrior', 0.064)",0.7619064104,0.02343891807
+uni,patient,2,103,ImagePriorFixed,1,raw,0.7723300202,0.03386252795
+uni,patient,2,103,Matched50,9,"('Matched50', 0.004)",0.7482899431,0.00982245078
+uni,patient,2,103,Matched50Fixed,1,raw,0.7482899431,0.00982245078
+uni,patient,2,103,MatchedOutside1,1,raw,0.740574538,0.002107045709
+uni,patient,2,103,MatchedOutside2,1,raw,0.7414994278,0.003031935509
+uni,patient,2,103,MatchedOutside3,1,raw,0.7382175161,-0.0002499762291
+uni,patient,2,103,MatchedOutside4,1,raw,0.7374480169,-0.001019475361
+uni,patient,2,103,MatchedOutside5,1,raw,0.7382962474,-0.0001712448679
+uni,patient,2,103,Members,1,raw,0.7404953579,0.002027865625
+uni,patient,2,103,Nonlinear50,36,"('RBF50_0.1', 0.004)",0.7461804711,0.007712978863
+uni,patient,2,103,Outside,1,raw,0.7380721044,-0.0003953878636
+uni,patient,2,103,Ranks,9,"('Ranks', 0.004)",0.7383760001,-9.149222409e-05
+uni,patient,2,103,RanksFixed,1,raw,0.7384674923,0
+uni,patient,2,103,ReScorePathRaw,1,0.4,0.8700514098,0.1315839175
+uni,patient,2,103,ReScorePathRefit,1,0.4,0.752134471,0.01366697869
+uni,patient,2,103,ReScorePathResidual,1,0.4,0.7524351929,0.01396770062
+uni,patient,2,103,ReScoreRankRaw,1,1.5,0.889517136,0.1510496437
+uni,patient,2,103,ReScoreRankRefit,1,1.5,0.7512393301,0.0127718378
+uni,patient,2,103,ReScoreRankResidual,1,1.5,0.7534724547,0.01500496237
+uni,patient,2,103,RerankOutside,1,raw,0.7379653397,-0.0005021526258
+uni,patient,2,103,Residual50,36,"(0.0, 0.032)",0.7518003645,0.01333287218
+uni,patient,2,103,StackRanks,9,0.004,0.741364601,0.002897108733
+uni,patient,2,103,StackRanksFixed,1,raw,0.7425375313,0.004070039067
+uni,patient,2,103,TaskRank,65,"(0.0, 0.4)",0.762387369,0.02391987669
+uni,patient,2,103,TaskScore,65,"(0.25, 1.0)",0.760591862,0.02212436972
+uni,patient,3,102,AxisRank,1,per-axis-LOO,0.9371217467,0.007982381522
+uni,patient,3,102,AxisScore,1,per-axis-LOO,0.9394225838,0.0102832186
+uni,patient,3,102,Direct,1,raw,0.9410652647,0.01192589947
+uni,patient,3,102,Distill,15,"(0.1, 1.0)",0.9400840183,0.01094465312
+uni,patient,3,102,Identity,9,"('Identity', 0.002)",0.9431859342,0.01404656897
+uni,patient,3,102,IdentityFixed,1,raw,0.9431859342,0.01404656897
+uni,patient,3,102,ImagePrior,9,"('ImagePrior', 0.016)",0.9422557366,0.01311637145
+uni,patient,3,102,ImagePriorFixed,1,raw,0.9500129391,0.02087357385
+uni,patient,3,102,Matched50,9,"('Matched50', 0.016)",0.9363899246,0.007250559425
+uni,patient,3,102,Matched50Fixed,1,raw,0.9354279897,0.006288624461
+uni,patient,3,102,MatchedOutside1,1,raw,0.9302330771,0.001093711853
+uni,patient,3,102,MatchedOutside2,1,raw,0.9303804468,0.001241081617
+uni,patient,3,102,MatchedOutside3,1,raw,0.9311075245,0.001968159265
+uni,patient,3,102,MatchedOutside4,1,raw,0.9310241672,0.001884801963
+uni,patient,3,102,MatchedOutside5,1,raw,0.9303465635,0.001207198305
+uni,patient,3,102,Members,1,raw,0.9261802494,-0.002959115819
+uni,patient,3,102,Nonlinear50,36,"('Poly50', 0.008)",0.9345697199,0.005430354718
+uni,patient,3,102,Outside,1,raw,0.9305615502,0.001422185001
+uni,patient,3,102,Ranks,9,"('Ranks', 0.008)",0.9321308725,0.002991507295
+uni,patient,3,102,RanksFixed,1,raw,0.9291393652,0
+uni,patient,3,102,ReScorePathRaw,1,0.7,1.053187458,0.1240480932
+uni,patient,3,102,ReScorePathRefit,1,0.7,0.9422351246,0.01309575936
+uni,patient,3,102,ReScorePathResidual,1,0.7,0.937940133,0.008800767786
+uni,patient,3,102,ReScoreRankRaw,1,1.0,1.060075043,0.1309356775
+uni,patient,3,102,ReScoreRankRefit,1,1.0,0.9451367199,0.01599735466
+uni,patient,3,102,ReScoreRankResidual,1,1.0,0.9383928089,0.009253443659
+uni,patient,3,102,RerankOutside,1,raw,0.9307004553,0.001561090059
+uni,patient,3,102,Residual50,36,"(1.0, 0.064)",0.939360798,0.0102214328
+uni,patient,3,102,StackRanks,9,0.016,0.93566465,0.00652528476
+uni,patient,3,102,StackRanksFixed,1,raw,0.9320752221,0.002935856876
+uni,patient,3,102,TaskRank,65,"(0.0, 0.4)",0.9404901398,0.01135077455
+uni,patient,3,102,TaskScore,65,"(0.25, 1.0)",0.9387802124,0.009640847224
+uni,patient,4,102,AxisRank,1,per-axis-LOO,0.823312267,0.01011401223
+uni,patient,4,102,AxisScore,1,per-axis-LOO,0.8235045181,0.01030626327
+uni,patient,4,102,Direct,1,raw,0.8254430304,0.01224477559
+uni,patient,4,102,Distill,15,"(1.0, 0.5)",0.8273154273,0.01411717256
+uni,patient,4,102,Identity,9,"('Identity', 0.064)",0.8252112584,0.0120130036
+uni,patient,4,102,IdentityFixed,1,raw,0.8225367381,0.009338483366
+uni,patient,4,102,ImagePrior,9,"('ImagePrior', 0.064)",0.8259984193,0.01280016448
+uni,patient,4,102,ImagePriorFixed,1,raw,0.8284908912,0.01529263646
+uni,patient,4,102,Matched50,9,"('Matched50', 0.002)",0.8216855875,0.008487332699
+uni,patient,4,102,Matched50Fixed,1,raw,0.820257067,0.007058812176
+uni,patient,4,102,MatchedOutside1,1,raw,0.8147547377,0.001556482891
+uni,patient,4,102,MatchedOutside2,1,raw,0.812182359,-0.00101589581
+uni,patient,4,102,MatchedOutside3,1,raw,0.813817509,0.0006192542015
+uni,patient,4,102,MatchedOutside4,1,raw,0.8155927678,0.002394513038
+uni,patient,4,102,MatchedOutside5,1,raw,0.8130398322,-0.0001584225814
+uni,patient,4,102,Members,1,raw,0.8125922544,-0.0006060003826
+uni,patient,4,102,Nonlinear50,36,"('RBF50_0.1', 0.004)",0.8208148337,0.007616578915
+uni,patient,4,102,Outside,1,raw,0.8135451771,0.0003469223545
+uni,patient,4,102,Ranks,9,"('Ranks', 0.004)",0.8153576576,0.002159402867
+uni,patient,4,102,RanksFixed,1,raw,0.8131982548,0
+uni,patient,4,102,ReScorePathRaw,1,0.7,0.9633018965,0.1501036417
+uni,patient,4,102,ReScorePathRefit,1,0.7,0.8428757701,0.02967751537
+uni,patient,4,102,ReScorePathResidual,1,0.7,0.8220288653,0.008830610483
+uni,patient,4,102,ReScoreRankRaw,1,1.5,0.9909593114,0.1777610566
+uni,patient,4,102,ReScoreRankRefit,1,1.5,0.8470992777,0.0339010229
+uni,patient,4,102,ReScoreRankResidual,1,1.5,0.8234784504,0.01028019559
+uni,patient,4,102,RerankOutside,1,raw,0.8131287008,-6.955399727e-05
+uni,patient,4,102,Residual50,36,"(0.1, 0.032)",0.8220409848,0.008842730043
+uni,patient,4,102,StackRanks,9,0.008,0.8180290769,0.004830822167
+uni,patient,4,102,StackRanksFixed,1,raw,0.8140849623,0.0008867074906
+uni,patient,4,102,TaskRank,65,"(0.25, 1.5)",0.8261531199,0.01295486512
+uni,patient,4,102,TaskScore,65,"(0.25, 1.0)",0.8242369464,0.01103869166
+uni,source,1,103,AxisRank,1,per-axis-LOO,0.8012242308,0.03621011426
+uni,source,1,103,AxisScore,1,per-axis-LOO,0.7979047855,0.03289066891
+uni,source,1,103,Direct,1,raw,0.7979867901,0.03297267358
+uni,source,1,103,Distill,15,"(1.0, 1.0)",0.7941582076,0.02914409108
+uni,source,1,103,Identity,9,"('Identity', 0.032)",0.7971669048,0.03215278827
+uni,source,1,103,IdentityFixed,1,raw,0.7923076345,0.02729351794
+uni,source,1,103,ImagePrior,9,"('ImagePrior', 0.064)",0.7995759162,0.03456179966
+uni,source,1,103,ImagePriorFixed,1,raw,0.8020092325,0.03699511595
+uni,source,1,103,Matched50,9,"('Matched50', 0.002)",0.764515862,-0.0004982545606
+uni,source,1,103,Matched50Fixed,1,raw,0.7692717609,0.004257644372
+uni,source,1,103,MatchedOutside1,1,raw,0.7644532856,-0.0005608309519
+uni,source,1,103,MatchedOutside2,1,raw,0.7619442708,-0.003069845778
+uni,source,1,103,MatchedOutside3,1,raw,0.7644667175,-0.0005473990137
+uni,source,1,103,MatchedOutside4,1,raw,0.7616106838,-0.003403432796
+uni,source,1,103,MatchedOutside5,1,raw,0.7624647072,-0.00254940938
+uni,source,1,103,Members,1,raw,0.7680459727,0.00303185613
+uni,source,1,103,Nonlinear50,36,"('RBF50_0.1', 0.004)",0.7713668188,0.006352702224
+uni,source,1,103,Outside,1,raw,0.7640975746,-0.0009165419063
+uni,source,1,103,Ranks,9,"('Ranks', 0.004)",0.7695644161,0.004550299574
+uni,source,1,103,RanksFixed,1,raw,0.7650141166,0
+uni,source,1,103,ReScorePathRaw,1,0.4,0.8753732499,0.1103591334
+uni,source,1,103,ReScorePathRefit,1,0.4,0.7814860033,0.01647188672
+uni,source,1,103,ReScorePathResidual,1,0.4,0.7835989495,0.01858483294
+uni,source,1,103,ReScoreRankRaw,1,1.5,0.8976675598,0.1326534432
+uni,source,1,103,ReScoreRankRefit,1,1.5,0.7882677359,0.02325361931
+uni,source,1,103,ReScoreRankResidual,1,1.5,0.7849543054,0.01994018884
+uni,source,1,103,RerankOutside,1,raw,0.7642132817,-0.0008008348919
+uni,source,1,103,Residual50,36,"(0.0, 0.016)",0.7635143339,-0.001499782658
+uni,source,1,103,StackRanks,9,0.004,0.7696162317,0.004602115186
+uni,source,1,103,StackRanksFixed,1,raw,0.768702834,0.003688717426
+uni,source,1,103,TaskRank,65,"(0.25, 2.0)",0.7991722999,0.0341581833
+uni,source,1,103,TaskScore,65,"(0.25, 1.5)",0.7982439546,0.03322983807
+uni,source,2,103,AxisRank,1,per-axis-LOO,0.893051992,0.008053823762
+uni,source,2,103,AxisScore,1,per-axis-LOO,0.8986682459,0.01367007772
+uni,source,2,103,Direct,1,raw,0.8929824977,0.007984329446
+uni,source,2,103,Distill,15,"(1.0, 1.0)",0.8911097775,0.006111609334
+uni,source,2,103,Identity,9,"('Identity', 0.004)",0.8941127575,0.009114589247
+uni,source,2,103,IdentityFixed,1,raw,0.8960887701,0.01109060193
+uni,source,2,103,ImagePrior,9,"('ImagePrior', 0.016)",0.9010680096,0.01606984135
+uni,source,2,103,ImagePriorFixed,1,raw,0.9117943579,0.0267961897
+uni,source,2,103,Matched50,9,"('Matched50', 0.008)",0.8863279075,0.001329739308
+uni,source,2,103,Matched50Fixed,1,raw,0.8842763856,-0.0007217826356
+uni,source,2,103,MatchedOutside1,1,raw,0.8846109698,-0.0003871983977
+uni,source,2,103,MatchedOutside2,1,raw,0.8853698274,0.0003716591485
+uni,source,2,103,MatchedOutside3,1,raw,0.8841785652,-0.0008196030318
+uni,source,2,103,MatchedOutside4,1,raw,0.8849541169,-4.405129686e-05
+uni,source,2,103,MatchedOutside5,1,raw,0.8862626236,0.001264455367
+uni,source,2,103,Members,1,raw,0.8836274128,-0.001370755384
+uni,source,2,103,Nonlinear50,36,"('Poly50', 0.002)",0.8817999539,-0.003198214297
+uni,source,2,103,Outside,1,raw,0.8857602113,0.0007620430691
+uni,source,2,103,Ranks,9,"('Ranks', 0.004)",0.8865122347,0.001514066451
+uni,source,2,103,RanksFixed,1,raw,0.8849981682,0
+uni,source,2,103,ReScorePathRaw,1,0.7,1.01468163,0.1296834616
+uni,source,2,103,ReScorePathRefit,1,0.7,0.8857354814,0.0007373132226
+uni,source,2,103,ReScorePathResidual,1,0.7,0.8880343805,0.003036212294
+uni,source,2,103,ReScoreRankRaw,1,1.5,1.036895871,0.1518977026
+uni,source,2,103,ReScoreRankRefit,1,1.5,0.8936823656,0.008684197369
+uni,source,2,103,ReScoreRankResidual,1,1.5,0.8893647453,0.004366577053
+uni,source,2,103,RerankOutside,1,raw,0.886133728,0.001135559769
+uni,source,2,103,Residual50,36,"(0.1, 0.064)",0.887861666,0.002863497767
+uni,source,2,103,StackRanks,9,0.004,0.8867605521,0.001762383876
+uni,source,2,103,StackRanksFixed,1,raw,0.8866236574,0.001625489145
+uni,source,2,103,TaskRank,65,"(0.25, 1.5)",0.895762696,0.01076452783
+uni,source,2,103,TaskScore,65,"(0.25, 1.5)",0.8931540093,0.008155841102
+uni,source,3,102,AxisRank,1,per-axis-LOO,0.9584184532,0.00572771126
+uni,source,3,102,AxisScore,1,per-axis-LOO,0.9637443464,0.01105360452
+uni,source,3,102,Direct,1,raw,0.9604395101,0.007748768161
+uni,source,3,102,Distill,15,"(1.0, 1.0)",0.9608332656,0.008142523677
+uni,source,3,102,Identity,9,"('Identity', 0.016)",0.9602350117,0.007544269775
+uni,source,3,102,IdentityFixed,1,raw,0.9653450589,0.01265431699
+uni,source,3,102,ImagePrior,9,"('ImagePrior', 0.064)",0.9607784803,0.008087738432
+uni,source,3,102,ImagePriorFixed,1,raw,0.9701266701,0.01743592819
+uni,source,3,102,Matched50,9,"('Matched50', 0.008)",0.9550008143,0.002310072388
+uni,source,3,102,Matched50Fixed,1,raw,0.9548998025,0.002209060624
+uni,source,3,102,MatchedOutside1,1,raw,0.9539889333,0.001298191397
+uni,source,3,102,MatchedOutside2,1,raw,0.9508444975,-0.001846244438
+uni,source,3,102,MatchedOutside3,1,raw,0.9518264499,-0.0008642920565
+uni,source,3,102,MatchedOutside4,1,raw,0.9519513967,-0.0007393452075
+uni,source,3,102,MatchedOutside5,1,raw,0.9519313806,-0.000759361284
+uni,source,3,102,Members,1,raw,0.9553975856,0.002706843673
+uni,source,3,102,Nonlinear50,36,"('RBF50_0.1', 0.008)",0.9543741034,0.001683361477
+uni,source,3,102,Outside,1,raw,0.9520127688,-0.0006779730931
+uni,source,3,102,Ranks,9,"('Ranks', 0.002)",0.9526907419,0
+uni,source,3,102,RanksFixed,1,raw,0.9526907419,0
+uni,source,3,102,ReScorePathRaw,1,0.4,1.091311545,0.138620803
+uni,source,3,102,ReScorePathRefit,1,0.4,0.9613118192,0.008621077246
+uni,source,3,102,ReScorePathResidual,1,0.4,0.9564112774,0.003720535501
+uni,source,3,102,ReScoreRankRaw,1,1.0,1.113938526,0.161247784
+uni,source,3,102,ReScoreRankRefit,1,1.0,0.9671107829,0.01442004095
+uni,source,3,102,ReScoreRankResidual,1,1.0,0.9578852475,0.005194505581
+uni,source,3,102,RerankOutside,1,raw,0.9519234097,-0.0007673321934
+uni,source,3,102,Residual50,36,"(0.0, 0.032)",0.9560082469,0.003317504945
+uni,source,3,102,StackRanks,9,0.004,0.9494321068,-0.003258635132
+uni,source,3,102,StackRanksFixed,1,raw,0.9502700311,-0.002420710817
+uni,source,3,102,TaskRank,65,"(0.0, 0.7)",0.9648908694,0.01220012753
+uni,source,3,102,TaskScore,65,"(0.25, 1.5)",0.9610854027,0.008394660784
+uni,source,4,102,AxisRank,1,per-axis-LOO,0.87333594,0.03500793454
+uni,source,4,102,AxisScore,1,per-axis-LOO,0.8693128862,0.03098488071
+uni,source,4,102,Direct,1,raw,0.8717080261,0.03338002061
+uni,source,4,102,Distill,15,"(1.0, 0.5)",0.8710307507,0.03270274529
+uni,source,4,102,Identity,9,"('Identity', 0.004)",0.8614603661,0.02313236062
+uni,source,4,102,IdentityFixed,1,raw,0.8575481739,0.01922016844
+uni,source,4,102,ImagePrior,9,"('ImagePrior', 0.004)",0.8535285036,0.01520049814
+uni,source,4,102,ImagePriorFixed,1,raw,0.8523864688,0.01405846335
+uni,source,4,102,Matched50,9,"('Matched50', 0.001)",0.8423482074,0.00402020195
+uni,source,4,102,Matched50Fixed,1,raw,0.8466187465,0.008290741037
+uni,source,4,102,MatchedOutside1,1,raw,0.8400201707,0.001692165286
+uni,source,4,102,MatchedOutside2,1,raw,0.8379109924,-0.0004170130651
+uni,source,4,102,MatchedOutside3,1,raw,0.8412210751,0.002893069659
+uni,source,4,102,MatchedOutside4,1,raw,0.8376024562,-0.0007255492528
+uni,source,4,102,MatchedOutside5,1,raw,0.8388676293,0.0005396238586
+uni,source,4,102,Members,1,raw,0.8386999828,0.0003719773537
+uni,source,4,102,Nonlinear50,36,"('RBF50_0.1', 0.001)",0.8469858523,0.008657846814
+uni,source,4,102,Outside,1,raw,0.8386677795,0.0003397740166
+uni,source,4,102,Ranks,9,"('Ranks', 0.001)",0.8363682048,-0.001959800685
+uni,source,4,102,RanksFixed,1,raw,0.8383280054,0
+uni,source,4,102,ReScorePathRaw,1,0.7,1.03750124,0.1991732348
+uni,source,4,102,ReScorePathRefit,1,0.7,0.8658210425,0.02749303709
+uni,source,4,102,ReScorePathResidual,1,0.7,0.8603674178,0.02203941236
+uni,source,4,102,ReScoreRankRaw,1,1.5,1.064538959,0.2262109532
+uni,source,4,102,ReScoreRankRefit,1,1.5,0.8724381822,0.03411017678
+uni,source,4,102,ReScoreRankResidual,1,1.5,0.8619286611,0.02360065568
+uni,source,4,102,RerankOutside,1,raw,0.8389787311,0.0006507256389
+uni,source,4,102,Residual50,36,"(0.0, 0.008)",0.8481577611,0.009829755639
+uni,source,4,102,StackRanks,9,0.001,0.8477473054,0.009419299945
+uni,source,4,102,StackRanksFixed,1,raw,0.8449341678,0.00660616233
+uni,source,4,102,TaskRank,65,"(0.0, 0.7)",0.8717080261,0.03338002061
+uni,source,4,102,TaskScore,65,"(0.25, 1.5)",0.8690826748,0.03075466932
+conch,patient,1,103,AxisRank,1,per-axis-LOO,0.8127482644,0.001184745999
+conch,patient,1,103,AxisScore,1,per-axis-LOO,0.8093606504,-0.002202868047
+conch,patient,1,103,Direct,1,raw,0.8122687349,0.0007052164859
+conch,patient,1,103,Distill,15,"(0.1, 1.0)",0.8093778527,-0.002185665696
+conch,patient,1,103,Identity,9,"('Identity', 0.002)",0.8178006722,0.006237153735
+conch,patient,1,103,IdentityFixed,1,raw,0.8178006722,0.006237153735
+conch,patient,1,103,ImagePrior,9,"('ImagePrior', 0.008)",0.8166178353,0.005054316849
+conch,patient,1,103,ImagePriorFixed,1,raw,0.8246498824,0.01308636397
+conch,patient,1,103,Matched50,9,"('Matched50', 0.008)",0.8075604293,-0.004003089148
+conch,patient,1,103,Matched50Fixed,1,raw,0.8091797527,-0.002383765729
+conch,patient,1,103,MatchedOutside1,1,raw,0.8124125809,0.0008490624704
+conch,patient,1,103,MatchedOutside2,1,raw,0.8115107221,-5.279628026e-05
+conch,patient,1,103,MatchedOutside3,1,raw,0.8095833588,-0.001980159605
+conch,patient,1,103,MatchedOutside4,1,raw,0.8119783337,0.0004148152855
+conch,patient,1,103,MatchedOutside5,1,raw,0.8105613383,-0.00100218015
+conch,patient,1,103,Members,1,raw,0.8117565479,0.0001930294937
+conch,patient,1,103,Nonlinear50,36,"('RBF50_0.1', 0.008)",0.8074128307,-0.004150687747
+conch,patient,1,103,Outside,1,raw,0.8114868999,-7.66185074e-05
+conch,patient,1,103,Ranks,9,"('Ranks', 0.008)",0.8071463674,-0.004417151034
+conch,patient,1,103,RanksFixed,1,raw,0.8115635184,0
+conch,patient,1,103,ReScorePathRaw,1,0.7,0.949948966,0.1383854476
+conch,patient,1,103,ReScorePathRefit,1,0.7,0.8133119079,0.001748389473
+conch,patient,1,103,ReScorePathResidual,1,0.7,0.8066784215,-0.00488509695
+conch,patient,1,103,ReScoreRankRaw,1,1.5,0.9768688997,0.1653053813
+conch,patient,1,103,ReScoreRankRefit,1,1.5,0.8221828904,0.010619372
+conch,patient,1,103,ReScoreRankResidual,1,1.5,0.8077540298,-0.003809488665
+conch,patient,1,103,RerankOutside,1,raw,0.8116684604,0.000104941932
+conch,patient,1,103,Residual50,36,"(0.1, 0.064)",0.8066988109,-0.004864707568
+conch,patient,1,103,StackRanks,9,0.016,0.8064080138,-0.005155504591
+conch,patient,1,103,StackRanksFixed,1,raw,0.8097096364,-0.001853882025
+conch,patient,1,103,TaskRank,65,"(0.25, 1.5)",0.8086431811,-0.002920337311
+conch,patient,1,103,TaskScore,65,"(0.5, 2.0)",0.807877499,-0.003686019434
+conch,patient,2,103,AxisRank,1,per-axis-LOO,0.7525164474,0.008229916399
+conch,patient,2,103,AxisScore,1,per-axis-LOO,0.7465473325,0.002260801505
+conch,patient,2,103,Direct,1,raw,0.7567007187,0.01241418767
+conch,patient,2,103,Distill,15,"(1.0, 1.0)",0.7524080678,0.008121536733
+conch,patient,2,103,Identity,9,"('Identity', 0.004)",0.7569077275,0.01262119653
+conch,patient,2,103,IdentityFixed,1,raw,0.7596221025,0.01533557152
+conch,patient,2,103,ImagePrior,9,"('ImagePrior', 0.064)",0.7561836505,0.01189711946
+conch,patient,2,103,ImagePriorFixed,1,raw,0.7685701159,0.02428358486
+conch,patient,2,103,Matched50,9,"('Matched50', 0.004)",0.745795604,0.001509072994
+conch,patient,2,103,Matched50Fixed,1,raw,0.745795604,0.001509072994
+conch,patient,2,103,MatchedOutside1,1,raw,0.7443479436,6.141260896e-05
+conch,patient,2,103,MatchedOutside2,1,raw,0.7438391519,-0.0004473791143
+conch,patient,2,103,MatchedOutside3,1,raw,0.7442258247,-6.070631953e-05
+conch,patient,2,103,MatchedOutside4,1,raw,0.7415014058,-0.002785125248
+conch,patient,2,103,MatchedOutside5,1,raw,0.7451438795,0.0008573484963
+conch,patient,2,103,Members,1,raw,0.7465068618,0.002220330746
+conch,patient,2,103,Nonlinear50,36,"('RBF50_0.1', 0.004)",0.7457004325,0.001413901514
+conch,patient,2,103,Outside,1,raw,0.7434500648,-0.0008364662416
+conch,patient,2,103,Ranks,9,"('Ranks', 0.001)",0.7530239471,0.00873741605
+conch,patient,2,103,RanksFixed,1,raw,0.744286531,0
+conch,patient,2,103,ReScorePathRaw,1,0.7,0.8683980793,0.1241115482
+conch,patient,2,103,ReScorePathRefit,1,0.7,0.7486372088,0.004350677796
+conch,patient,2,103,ReScorePathResidual,1,0.7,0.7464366287,0.0021500977
+conch,patient,2,103,ReScoreRankRaw,1,1.5,0.8883629039,0.1440763729
+conch,patient,2,103,ReScoreRankRefit,1,1.5,0.7542131316,0.009926600563
+conch,patient,2,103,ReScoreRankResidual,1,1.5,0.747775096,0.003488564996
+conch,patient,2,103,RerankOutside,1,raw,0.7432260465,-0.001060484475
+conch,patient,2,103,Residual50,36,"(0.0, 0.032)",0.7467610858,0.002474554795
+conch,patient,2,103,StackRanks,9,0.002,0.7447302054,0.0004436744247
+conch,patient,2,103,StackRanksFixed,1,raw,0.7447302054,0.0004436744247
+conch,patient,2,103,TaskRank,65,"(0.25, 2.0)",0.7551393457,0.01085281465
+conch,patient,2,103,TaskScore,65,"(0.25, 1.5)",0.7538314372,0.009544906174
+conch,patient,3,102,AxisRank,1,per-axis-LOO,0.9441303197,0.009275246788
+conch,patient,3,102,AxisScore,1,per-axis-LOO,0.9464421773,0.0115871044
+conch,patient,3,102,Direct,1,raw,0.9456824962,0.01082742326
+conch,patient,3,102,Distill,15,"(1.0, 0.5)",0.9427999472,0.007944874289
+conch,patient,3,102,Identity,9,"('Identity', 0.002)",0.9416943646,0.006839291638
+conch,patient,3,102,IdentityFixed,1,raw,0.9416943646,0.006839291638
+conch,patient,3,102,ImagePrior,9,"('ImagePrior', 0.008)",0.9457551122,0.01090003928
+conch,patient,3,102,ImagePriorFixed,1,raw,0.9484676437,0.0136125707
+conch,patient,3,102,Matched50,9,"('Matched50', 0.016)",0.9434918683,0.008636795307
+conch,patient,3,102,Matched50Fixed,1,raw,0.9428219727,0.007966899702
+conch,patient,3,102,MatchedOutside1,1,raw,0.9368869171,0.002031844163
+conch,patient,3,102,MatchedOutside2,1,raw,0.9348043681,-5.070480092e-05
+conch,patient,3,102,MatchedOutside3,1,raw,0.9343478973,-0.0005071756808
+conch,patient,3,102,MatchedOutside4,1,raw,0.9359436853,0.00108861238
+conch,patient,3,102,MatchedOutside5,1,raw,0.9365945704,0.001739497454
+conch,patient,3,102,Members,1,raw,0.9332949168,-0.001560156146
+conch,patient,3,102,Nonlinear50,36,"('RBF50_1', 0.004)",0.9399808858,0.0051258129
+conch,patient,3,102,Outside,1,raw,0.9355987383,0.0007436653134
+conch,patient,3,102,Ranks,9,"('Ranks', 0.008)",0.9380537863,0.003198713398
+conch,patient,3,102,RanksFixed,1,raw,0.9348550729,0
+conch,patient,3,102,ReScorePathRaw,1,0.7,1.065952542,0.1310974688
+conch,patient,3,102,ReScorePathRefit,1,0.7,0.9463529063,0.01149783334
+conch,patient,3,102,ReScorePathResidual,1,0.7,0.9413600916,0.006505018644
+conch,patient,3,102,ReScoreRankRaw,1,1.5,1.080169137,0.1453140636
+conch,patient,3,102,ReScoreRankRefit,1,1.5,0.9534328593,0.01857778635
+conch,patient,3,102,ReScoreRankResidual,1,1.5,0.9423595899,0.007504516902
+conch,patient,3,102,RerankOutside,1,raw,0.9358278192,0.0009727462046
+conch,patient,3,102,Residual50,36,"(0.0, 0.064)",0.9438045396,0.008949466609
+conch,patient,3,102,StackRanks,9,0.008,0.9396101536,0.004755080648
+conch,patient,3,102,StackRanksFixed,1,raw,0.9386276468,0.003772573826
+conch,patient,3,102,TaskRank,65,"(0.25, 2.0)",0.9432756857,0.008420612718
+conch,patient,3,102,TaskScore,65,"(0.25, 1.5)",0.9425875095,0.007732436537
+conch,patient,4,102,AxisRank,1,per-axis-LOO,0.8388035706,0.01095589574
+conch,patient,4,102,AxisScore,1,per-axis-LOO,0.8350771076,0.007229432725
+conch,patient,4,102,Direct,1,raw,0.8436843428,0.01583666797
+conch,patient,4,102,Distill,15,"(1.0, 1.0)",0.8476559481,0.01980827329
+conch,patient,4,102,Identity,9,"('Identity', 0.008)",0.8418220698,0.01397439495
+conch,patient,4,102,IdentityFixed,1,raw,0.8388210009,0.01097332605
+conch,patient,4,102,ImagePrior,9,"('ImagePrior', 0.064)",0.8440476296,0.01619995473
+conch,patient,4,102,ImagePriorFixed,1,raw,0.8423309534,0.01448327861
+conch,patient,4,102,Matched50,9,"('Matched50', 0.002)",0.8328065111,0.004958836276
+conch,patient,4,102,Matched50Fixed,1,raw,0.8326088042,0.004761129312
+conch,patient,4,102,MatchedOutside1,1,raw,0.8280506157,0.0002029408539
+conch,patient,4,102,MatchedOutside2,1,raw,0.8283197513,0.0004720764277
+conch,patient,4,102,MatchedOutside3,1,raw,0.8260515808,-0.001796094001
+conch,patient,4,102,MatchedOutside4,1,raw,0.8280854785,0.0002378036949
+conch,patient,4,102,MatchedOutside5,1,raw,0.8270274009,-0.0008202739815
+conch,patient,4,102,Members,1,raw,0.8297101122,0.001862437355
+conch,patient,4,102,Nonlinear50,36,"('RBF50_0.1', 0.002)",0.8328843188,0.005036643946
+conch,patient,4,102,Outside,1,raw,0.8271990051,-0.0006486697183
+conch,patient,4,102,Ranks,9,"('Ranks', 0.002)",0.8278476748,0
+conch,patient,4,102,RanksFixed,1,raw,0.8278476748,0
+conch,patient,4,102,ReScorePathRaw,1,1.0,0.9871375126,0.1592898377
+conch,patient,4,102,ReScorePathRefit,1,1.0,0.8394609756,0.01161330081
+conch,patient,4,102,ReScorePathResidual,1,1.0,0.8349516898,0.007104015009
+conch,patient,4,102,ReScoreRankRaw,1,1.5,1.002943496,0.175095821
+conch,patient,4,102,ReScoreRankRefit,1,1.5,0.8452395422,0.01739186732
+conch,patient,4,102,ReScoreRankResidual,1,1.5,0.8362166851,0.008369010237
+conch,patient,4,102,RerankOutside,1,raw,0.8271638909,-0.0006837839019
+conch,patient,4,102,Residual50,36,"(0.0, 0.032)",0.8331945136,0.00534683879
+conch,patient,4,102,StackRanks,9,0.004,0.8308125196,0.00296484478
+conch,patient,4,102,StackRanksFixed,1,raw,0.8291817341,0.001334059309
+conch,patient,4,102,TaskRank,65,"(0.0, 1.0)",0.8436843428,0.01583666797
+conch,patient,4,102,TaskScore,65,"(0.25, 2.0)",0.8399672278,0.01211955296
+conch,source,1,103,AxisRank,1,per-axis-LOO,0.7972323913,0.01707921005
+conch,source,1,103,AxisScore,1,per-axis-LOO,0.793787845,0.01363466378
+conch,source,1,103,Direct,1,raw,0.8017688205,0.02161563926
+conch,source,1,103,Distill,15,"(1.0, 1.0)",0.796856109,0.01670292779
+conch,source,1,103,Identity,9,"('Identity', 0.016)",0.8008348781,0.02068169689
+conch,source,1,103,IdentityFixed,1,raw,0.7997854573,0.01963227603
+conch,source,1,103,ImagePrior,9,"('ImagePrior', 0.064)",0.8069468465,0.02679366527
+conch,source,1,103,ImagePriorFixed,1,raw,0.819883113,0.0397299318
+conch,source,1,103,Matched50,9,"('Matched50', 0.002)",0.7713332543,-0.008819926934
+conch,source,1,103,Matched50Fixed,1,raw,0.7753221942,-0.004830987063
+conch,source,1,103,MatchedOutside1,1,raw,0.7806670122,0.0005138309649
+conch,source,1,103,MatchedOutside2,1,raw,0.7802602754,0.0001070942128
+conch,source,1,103,MatchedOutside3,1,raw,0.7801527125,-4.686889553e-07
+conch,source,1,103,MatchedOutside4,1,raw,0.7791624094,-0.000990771794
+conch,source,1,103,MatchedOutside5,1,raw,0.7789427144,-0.001210466815
+conch,source,1,103,Members,1,raw,0.7804836444,0.0003304632183
+conch,source,1,103,Nonlinear50,36,"('RBF50_0.1', 0.002)",0.7751687079,-0.004984473354
+conch,source,1,103,Outside,1,raw,0.7802528265,9.964526965e-05
+conch,source,1,103,Ranks,9,"('Ranks', 0.002)",0.7801531812,0
+conch,source,1,103,RanksFixed,1,raw,0.7801531812,0
+conch,source,1,103,ReScorePathRaw,1,0.7,0.8922098466,0.1120566654
+conch,source,1,103,ReScorePathRefit,1,0.7,0.7845285818,0.004375400603
+conch,source,1,103,ReScorePathResidual,1,0.7,0.7895873609,0.009434179656
+conch,source,1,103,ReScoreRankRaw,1,1.5,0.9059082911,0.1257551099
+conch,source,1,103,ReScoreRankRefit,1,1.5,0.7893638851,0.009210703879
+conch,source,1,103,ReScoreRankResidual,1,1.5,0.7902473976,0.01009421639
+conch,source,1,103,RerankOutside,1,raw,0.7803139331,0.0001607518786
+conch,source,1,103,Residual50,36,"(0.0, 0.016)",0.7720405637,-0.008112617565
+conch,source,1,103,StackRanks,9,0.002,0.7813174742,0.001164292935
+conch,source,1,103,StackRanksFixed,1,raw,0.7813174742,0.001164292935
+conch,source,1,103,TaskRank,65,"(0.25, 3.0)",0.8033826653,0.02322948407
+conch,source,1,103,TaskScore,65,"(0.25, 2.0)",0.8011575866,0.02100440534
+conch,source,2,103,AxisRank,1,per-axis-LOO,0.9275213318,0.01884649866
+conch,source,2,103,AxisScore,1,per-axis-LOO,0.9244884629,0.01581362982
+conch,source,2,103,Direct,1,raw,0.9279242888,0.01924945573
+conch,source,2,103,Distill,15,"(1.0, 1.0)",0.9175731596,0.008898326445
+conch,source,2,103,Identity,9,"('Identity', 0.002)",0.9299088551,0.02123402201
+conch,source,2,103,IdentityFixed,1,raw,0.9299088551,0.02123402201
+conch,source,2,103,ImagePrior,9,"('ImagePrior', 0.004)",0.9421629108,0.03348807765
+conch,source,2,103,ImagePriorFixed,1,raw,0.9466030792,0.03792824606
+conch,source,2,103,Matched50,9,"('Matched50', 0.008)",0.9175519929,0.008877159796
+conch,source,2,103,Matched50Fixed,1,raw,0.9133160066,0.004641173526
+conch,source,2,103,MatchedOutside1,1,raw,0.9090004678,0.0003256346376
+conch,source,2,103,MatchedOutside2,1,raw,0.9087104918,3.565867382e-05
+conch,source,2,103,MatchedOutside3,1,raw,0.907752618,-0.0009222151081
+conch,source,2,103,MatchedOutside4,1,raw,0.90779547,-0.0008793631381
+conch,source,2,103,MatchedOutside5,1,raw,0.9095393894,0.0008645562569
+conch,source,2,103,Members,1,raw,0.9094700912,0.0007952580977
+conch,source,2,103,Nonlinear50,36,"('RBF50_4', 0.002)",0.9267559893,0.01808115615
+conch,source,2,103,Outside,1,raw,0.9086244565,-5.0376655e-05
+conch,source,2,103,Ranks,9,"('Ranks', 0.004)",0.9130406247,0.004365791606
+conch,source,2,103,RanksFixed,1,raw,0.9086748331,0
+conch,source,2,103,ReScorePathRaw,1,0.7,1.045847551,0.1371727177
+conch,source,2,103,ReScorePathRefit,1,0.7,0.9049108608,-0.003763972288
+conch,source,2,103,ReScorePathResidual,1,0.7,0.9219273867,0.01325255353
+conch,source,2,103,ReScoreRankRaw,1,1.5,1.055612706,0.1469378733
+conch,source,2,103,ReScoreRankRefit,1,1.5,0.9072537387,-0.001421094422
+conch,source,2,103,ReScoreRankResidual,1,1.5,0.9232135228,0.01453868968
+conch,source,2,103,RerankOutside,1,raw,0.9090353553,0.0003605221904
+conch,source,2,103,Residual50,36,"(0.1, 0.064)",0.9182363336,0.009561500507
+conch,source,2,103,StackRanks,9,0.004,0.9118247074,0.003149874291
+conch,source,2,103,StackRanksFixed,1,raw,0.9079232231,-0.0007516100487
+conch,source,2,103,TaskRank,65,"(0.25, 2.0)",0.9288623845,0.0201875514
+conch,source,2,103,TaskScore,65,"(0.5, 3.0)",0.9241069398,0.0154321067
+conch,source,3,102,AxisRank,1,per-axis-LOO,0.9536611197,0.01024198193
+conch,source,3,102,AxisScore,1,per-axis-LOO,0.9566468853,0.01322774748
+conch,source,3,102,Direct,1,raw,0.9607959751,0.01737683728
+conch,source,3,102,Distill,15,"(1.0, 1.0)",0.962475873,0.01905673517
+conch,source,3,102,Identity,9,"('Identity', 0.064)",0.9600851965,0.01666605866
+conch,source,3,102,IdentityFixed,1,raw,0.9514725386,0.008053400802
+conch,source,3,102,ImagePrior,9,"('ImagePrior', 0.064)",0.9591481567,0.01572901895
+conch,source,3,102,ImagePriorFixed,1,raw,0.9539491168,0.01052997897
+conch,source,3,102,Matched50,9,"('Matched50', 0.002)",0.9528838144,0.009464676588
+conch,source,3,102,Matched50Fixed,1,raw,0.9539661443,0.01054700646
+conch,source,3,102,MatchedOutside1,1,raw,0.9442814507,0.0008623128665
+conch,source,3,102,MatchedOutside2,1,raw,0.941240044,-0.002179093802
+conch,source,3,102,MatchedOutside3,1,raw,0.9427445104,-0.0006746273755
+conch,source,3,102,MatchedOutside4,1,raw,0.9450795301,0.001660392332
+conch,source,3,102,MatchedOutside5,1,raw,0.9440345943,0.0006154564633
+conch,source,3,102,Members,1,raw,0.9445843231,0.00116518528
+conch,source,3,102,Nonlinear50,36,"('RBF50_0.1', 0.004)",0.9522830237,0.008863885955
+conch,source,3,102,Outside,1,raw,0.9431872481,-0.0002318896674
+conch,source,3,102,Ranks,9,"('Ranks', 0.004)",0.9463900397,0.002970901934
+conch,source,3,102,RanksFixed,1,raw,0.9434191378,0
+conch,source,3,102,ReScorePathRaw,1,0.7,1.088451759,0.1450326215
+conch,source,3,102,ReScorePathRefit,1,0.7,0.9523758745,0.008956736727
+conch,source,3,102,ReScorePathResidual,1,0.7,0.9538753386,0.01045620077
+conch,source,3,102,ReScoreRankRaw,1,1.5,1.114930155,0.1715110169
+conch,source,3,102,ReScoreRankRefit,1,1.5,0.9616415724,0.01822243463
+conch,source,3,102,ReScoreRankResidual,1,1.5,0.9563085305,0.01288939268
+conch,source,3,102,RerankOutside,1,raw,0.9431031665,-0.0003159713151
+conch,source,3,102,Residual50,36,"(0.0, 0.016)",0.956874674,0.01345553621
+conch,source,3,102,StackRanks,9,0.008,0.9494401138,0.006020976052
+conch,source,3,102,StackRanksFixed,1,raw,0.9434142432,-4.894556251e-06
+conch,source,3,102,TaskRank,65,"(0.0, 1.0)",0.9665855051,0.02316636731
+conch,source,3,102,TaskScore,65,"(0.25, 2.0)",0.9587298089,0.01531067109
+conch,source,4,102,AxisRank,1,per-axis-LOO,0.8994505066,0.02829805217
+conch,source,4,102,AxisScore,1,per-axis-LOO,0.8939136792,0.02276122475
+conch,source,4,102,Direct,1,raw,0.9001414718,0.02898901738
+conch,source,4,102,Distill,15,"(1.0, 0.5)",0.8987833736,0.02763091914
+conch,source,4,102,Identity,9,"('Identity', 0.002)",0.8906230721,0.01947061767
+conch,source,4,102,IdentityFixed,1,raw,0.8906230721,0.01947061767
+conch,source,4,102,ImagePrior,9,"('ImagePrior', 0.064)",0.8978073174,0.02665486293
+conch,source,4,102,ImagePriorFixed,1,raw,0.8933160904,0.02216363592
+conch,source,4,102,Matched50,9,"('Matched50', 0.001)",0.8643978913,-0.006754563113
+conch,source,4,102,Matched50Fixed,1,raw,0.8732633464,0.002110891973
+conch,source,4,102,MatchedOutside1,1,raw,0.8711087179,-4.37365289e-05
+conch,source,4,102,MatchedOutside2,1,raw,0.8702356684,-0.0009167860485
+conch,source,4,102,MatchedOutside3,1,raw,0.8739098653,0.002757410888
+conch,source,4,102,MatchedOutside4,1,raw,0.8711636287,1.117424921e-05
+conch,source,4,102,MatchedOutside5,1,raw,0.871472867,0.000320412499
+conch,source,4,102,Members,1,raw,0.8709066855,-0.0002457689513
+conch,source,4,102,Nonlinear50,36,"('RBF50_0.1', 0.002)",0.8710957931,-5.666135668e-05
+conch,source,4,102,Outside,1,raw,0.8715646089,0.0004121544335
+conch,source,4,102,Ranks,9,"('Ranks', 0.001)",0.8664520859,-0.004700368594
+conch,source,4,102,RanksFixed,1,raw,0.8711524545,0
+conch,source,4,102,ReScorePathRaw,1,1.0,1.083081083,0.2119286289
+conch,source,4,102,ReScorePathRefit,1,1.0,0.8860422977,0.01488984327
+conch,source,4,102,ReScorePathResidual,1,1.0,0.886663165,0.01551071051
+conch,source,4,102,ReScoreRankRaw,1,1.5,1.095094877,0.2239424226
+conch,source,4,102,ReScoreRankRefit,1,1.5,0.8921366979,0.02098424343
+conch,source,4,102,ReScoreRankResidual,1,1.5,0.8886171761,0.01746472168
+conch,source,4,102,RerankOutside,1,raw,0.872033138,0.0008806835204
+conch,source,4,102,Residual50,36,"(0.0, 0.016)",0.8677869459,-0.003365508508
+conch,source,4,102,StackRanks,9,0.001,0.8719992644,0.0008468099307
+conch,source,4,102,StackRanksFixed,1,raw,0.8732164676,0.002064013155
+conch,source,4,102,TaskRank,65,"(0.25, 3.0)",0.9014811173,0.03032866282
+conch,source,4,102,TaskScore,65,"(0.25, 2.0)",0.8985978376,0.0274453831
